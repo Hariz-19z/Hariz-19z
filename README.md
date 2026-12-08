@@ -1,5 +1,4 @@
 <img width="434" height="384" alt="faizaan-coding-loop" src="https://github.com/user-attachments/assets/08645313-ce0b-4cfe-8060-e34b0e2893ca" />
-## 💫 About Me
 
 Hola, I'm Faizaan 👋
 
