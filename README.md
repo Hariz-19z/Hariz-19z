@@ -1,10 +1,14 @@
-# 💫 About Me
+## 💫 About Me
 
 Hola, I'm Faizaan 👋
 
-- 🤖 Aspiring **AI/ML Engineer** interested in Machine Learning, Deep Learning and Computer Vision.
-- 🎓 B.Tech CSE (Data Science) student at Manipal University Jaipur.
-- 🧠 Exploring AI, robotics and intelligent systems.
+🎓 3rd-year B.Tech CSE (Data Science) student at Manipal University Jaipur.  
+🤖 Interested in Machine Learning, Artificial Intelligence and building practical, data-driven solutions.  
+🚀 Currently learning Machine Learning, exploring AI research, and building projects.  
+🧠 Passionate about Computer Vision, Deep Learning and intelligent systems.
+
+📫 **Email:** [rockymusic.edm@gmal.com](mailto:rockymusic.edm@gmal.com)  
+🔗 **LinkedIn:** [Faizaan Khan](https://www.linkedin.com/in/faizaan-khan-0402832b3/)
 
 ---
 
