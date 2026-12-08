@@ -7,16 +7,12 @@ Hola, I'm Faizaan 👋
 🚀 Currently learning Machine Learning, exploring AI research, and building projects.  
 🧠 Passionate about Computer Vision, Deep Learning and intelligent systems.
 
-📫 **Email:** [rockymusic.edm@gmail.com](mailto:rockymusic.edm@gmail.com)  
-🔗 **LinkedIn:** [Faizaan Khan](https://www.linkedin.com/in/faizaan-khan-0402832b3/)
-
 ---
 
 # 💻 Tech Stack
 
 ### 👨‍💻 Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
 ### 🤖 Machine Learning & Deep Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
