@@ -7,7 +7,7 @@ Hola, I'm Faizaan 👋
 🚀 Currently learning Machine Learning, exploring AI research, and building projects.  
 🧠 Passionate about Computer Vision, Deep Learning and intelligent systems.
 
-📫 **Email:** [rockymusic.edm@gmal.com](mailto:rockymusic.edm@gmal.com)  
+📫 **Email:** [rockymusic.edm@gmail.com](mailto:rockymusic.edm@gmail.com)  
 🔗 **LinkedIn:** [Faizaan Khan](https://www.linkedin.com/in/faizaan-khan-0402832b3/)
 
 ---
@@ -34,3 +34,13 @@ Hola, I'm Faizaan 👋
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📫 Connect With Me
+
+If I'm unavailable here, feel free to reach out to me through email or LinkedIn!
+
+💼 **LinkedIn:** [Faizaan Khan](https://www.linkedin.com/in/faizaan-khan-0402832b3/)
+
+📧 **Email:** [rockymusic.edm@gmail.com](mailto:rockymusic.edm@gmail.com)
