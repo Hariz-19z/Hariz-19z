@@ -1,4 +1,5 @@
-<img width="100%" alt="Faizaan Khan — AI and Machine Learning banner" src="https://raw.githubusercontent.com/Hariz-19z/Hariz-19z/main/banner.svg" />
+<img width="552" height="305" alt="faizaan-animated-banner" src="https://github.com/user-attachments/assets/19aa12fd-870d-46d9-8101-bbbd1399af53" />
+
 
 Hello, I'm Faizaan 👋
 
