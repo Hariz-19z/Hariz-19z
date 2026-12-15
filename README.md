@@ -1,4 +1,4 @@
-<img width="85%" alt="faizaan-animated-banner" src="https://github.com/user-attachments/assets/19aa12fd-870d-46d9-8101-bbbd1399af53" />
+<img width="100%" alt="faizaan-animated-banner" src="https://github.com/user-attachments/assets/19aa12fd-870d-46d9-8101-bbbd1399af53" />
 
 
 Hello, I'm Faizaan 👋
