@@ -1,11 +1,11 @@
 <img width="434" height="384" alt="faizaan-coding-loop" src="https://github.com/user-attachments/assets/08645313-ce0b-4cfe-8060-e34b0e2893ca" />
 
-Hola, I'm Faizaan 👋
+Hello, I'm Faizaan 👋
 
-🎓 3rd-year B.Tech CSE (Data Science) student at Manipal University Jaipur.  
+🎓 Prefinal-year B.Tech CSE (Data Science) student at Manipal University Jaipur.  
 🤖 Interested in Machine Learning, Artificial Intelligence and building practical, data-driven solutions.  
 🚀 Currently learning Machine Learning, exploring AI research, and building projects.  
-🧠 Passionate about Computer Vision, Deep Learning and intelligent systems.
+🧠 Passionate about Computer Vision, Deep Learning , intelligent systems and more
 
 ---
 
